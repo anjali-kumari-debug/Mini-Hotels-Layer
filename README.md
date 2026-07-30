@@ -33,6 +33,7 @@ When you see `listening on http://localhost:8080`, open
 **http://localhost:8080** in a browser (the container port 8080 is mapped to
 host 8080).
 
+
 Stop it with `Ctrl-C`. See **Cleanup** below to remove the container/image.
 
 ### Option B — Local (no Docker)
@@ -53,6 +54,10 @@ Then open **http://localhost:8080**, or curl the endpoints below.
 > The pipeline outputs are already committed under `out/`, so locally you can
 > skip step 1 and just run the API. Re-run step 1 any time to regenerate them;
 > results are deterministic (same matches every run).
+
+### Global URL Deployed on Render 
+
+https://mini-hotels-layer.onrender.com 
 
 ## Cleanup
 
