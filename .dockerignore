@@ -1,0 +1,15 @@
+# VCS / editor
+.git
+.gitignore
+*.md
+
+# Local build artifacts (rebuilt inside the image)
+api/hotels-api
+api/*.exe
+
+# Downloaded images from fetch_images.py (large, not needed in image)
+images/
+
+# Scratch / logs
+*.log
+/tmp

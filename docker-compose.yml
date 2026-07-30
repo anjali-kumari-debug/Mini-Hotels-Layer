@@ -1,0 +1,8 @@
+services:
+  hotels:
+    build: .
+    image: mini-hotels-layer
+    container_name: mini-hotels-layer
+    ports:
+      - "8080:8080"      # host:container — open http://localhost:8080
+    restart: unless-stopped

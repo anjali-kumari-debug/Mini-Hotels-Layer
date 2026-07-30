@@ -1,0 +1,139 @@
+hotel_id_a,hotel_id_b,name_a,name_b,distance_m,combined_score,name_cos,addr_cos
+A-12805,B-70507,Zing rooms,Zing Rooms by GuestHouse Suites,7.3,0.8231,1.0,0.8002
+A-98163,B-39903,Via RLV Green Palace,Fabhotel Rlv Green Palace,85.8,0.8214,0.8944,0.9455
+A-67221,B-36376,Fabexpress Rithun Residency,Via Rithun Residency - jayanagar,6.1,0.8044,0.7303,1.0
+A-84624,B-46996,Hotel Atithyaa,Hotel New Atithya,0.1,0.7672,0.713,0.9281
+A-39261,B-19883,S S LUMINA HOTEL,SS LUMINA HOTEL,74.4,0.7548,0.7912,0.8453
+A-67414,B-87076,OYO 623 Northern Suites,Northern Suites E Block,1.2,0.7096,0.7175,0.7971
+A-39467,B-89996,Fabhotel Peaceful Stay,Via Peaceful Stay - Yelahanka,430.3,0.7068,0.6939,1.0
+A-45714,B-62831,The President Hotel - Kumara Park,The President Hotel Kumara Park,292.7,0.6954,1.0,0.6222
+A-17021,B-28469,Hotel O Sree Balaji Residency,Sree Balaji Residency,338.4,0.6912,1.0,0.6865
+A-91490,B-70978,Royal Stay Mahadevpura,"FabHotel Royal Stay I - Near Phoenix Mall, Mahadevapura",2.5,0.6881,0.6155,0.8293
+A-51723,B-30159,Felix Inn  Manyata Tech Park,Fabexpress Felix Inn,7.2,0.6865,0.5774,0.8576
+A-55099,B-08048,Empark,FabHotel Empark,38.6,0.6764,1.0,0.5203
+A-33183,B-48106,KR Inn Manyata,GenX KR Inn Manyata,1.1,0.6626,0.8584,0.5511
+A-01300,B-03654,Hotel Champion Prince,Collection O 49608 Champion Prince,5.1,0.6586,0.7143,0.6881
+A-27353,B-20184,"Treebo 12 Degrees West, Domlur",TREEBO 12 DEGREES WEST DOMLUR,184.0,0.6586,1.0,0.5452
+A-60314,B-18594,"Ega Orchid, Luxury Apartment in Brookefield",Ega Orchid Luxury by HomeSlice,14.9,0.652,0.6362,0.7071
+A-92936,B-13120,V3R Residency,Olive Residency,11.2,0.6488,0.6445,0.7232
+A-76286,B-07573,Hotel Stay On The Way Bangalore Airport,Red Key Airport Transit Hotel Bangalore,277.6,0.6409,0.5252,0.917
+A-62826,B-65982,Treebo Raj Elegance Manyata Tech Park,Hotel Raj Elegance - Manayata Tech Park,9.4,0.6379,0.8404,0.5004
+A-85778,B-28804,Signature Inn,Fabhotel Prime Signature Inn,9.2,0.6324,1.0,0.4094
+A-81181,B-09993,Royal Wood Deluxe - Indiranagar,Royal Wood Executive,28.9,0.6314,0.4152,0.8381
+A-83295,B-76392,Capital O 2233 Kandi Tree,Kandi Tree Hotel,7.3,0.6302,0.6455,0.643
+A-21658,B-79422,Northern Suites @ E Block,Northern Suites C Block,464.6,0.6275,0.8696,0.7024
+A-83608,B-79218,Transtree Brookefields Corporate Stays,Transtree at Brookfields | Corporate Stays,15.5,0.6213,0.8721,0.4572
+A-07148,B-40058,AV Comforts,OYO 43308 Sri Sai Guru Comforts,2.7,0.6192,0.4642,0.794
+A-08308,B-40471, FabHotel Royal Wood Premier,ROYAL WOOD PREMIER,14.2,0.6185,1.0,0.3808
+A-44417,B-61126,Collection O 29 Church's Inn Near Cubbon Park,FabHotel 29th Church Inn,90.8,0.6158,0.6667,0.631
+A-11607,B-53145,"Zingy Stays, Koramangala ","Zingy Hostel Bengaluru, Koramangala",21.7,0.6137,0.6089,0.6777
+A-50183,B-54011,"FabHotel SLR Residency - AECS Layout, Brookefield",SLR Residency,0.3,0.6119,0.5927,0.6547
+A-18592,B-97764,Hotel Tea Pavilion,Tea Pavilion,382.1,0.6101,0.8165,0.6429
+A-49190,B-65119,"Octave Hotel, Double Road",Octave Hotel - Double Road,8.6,0.6089,1.0,0.3278
+A-84511,B-04995,Freshco Hotel,Oriva Freshco,71.1,0.6074,0.5385,0.7404
+A-09549,B-71581,Dr Rajkumar International Hotel,Hotel Likhith International,94.2,0.6041,0.6222,0.6781
+A-10311,B-02773,Bestinn Leisure Triton Suites,MySpace Triton Suites,0.2,0.6006,0.5673,0.626
+A-73116,B-36518,Hotel Purple Brigade,Hotel Rest Inn,9.9,0.5999,0.2988,0.8423
+A-27707,B-16270,Itsy Hotels Emirates Suites Bellandur,FabHotel Blueberry - Bellandur,2.2,0.5975,0.3441,0.8389
+A-83662,B-79742,Collection O Kalyan Nagar Bangalore,Collection O Kalyan Nagar Formerly Prime Square,0.1,0.5954,0.7385,0.5109
+A-81362,B-18101,Royal Woood Executive,FabHotel Royal Wood,8.1,0.595,0.6901,0.567
+A-45800,B-77439,Athasri Hotel HSR Layout,Fabhotel Srinidhi Stay Inn HSR Layout,157.5,0.5942,0.4243,0.7975
+A-42408,B-42357,Orange Corner,Orange Comforts,4.9,0.592,0.5729,0.65
+A-71994,B-93619,CRN Canary Sapphire,Hotel CRN Canary Sapphire,2.9,0.5901,0.8718,0.3837
+A-71747,B-20308,Royal samrat residency,Hotel O Royal Encore,33.4,0.589,0.3693,0.7958
+A-39897,B-41690,Fabhotel Brigade Suites,BRIGADE ROYALE,8.1,0.5856,0.5,0.6707
+A-55271,B-06603,FabHotel Royale Basant Residency,Golden Residency,63.4,0.585,0.4915,0.6596
+A-29304,B-70383,Dbrooks Hotel Bangalore,Capital O 25030 D'brooks,20.4,0.5844,0.2786,0.8689
+A-75266,B-47425,The Prime Hotel by Silicon Hearth,"FabHotel The Prime - Near HRBR Layout, Horamavu",11.9,0.5831,0.7746,0.4763
+A-73116,B-41690,Hotel Purple Brigade,BRIGADE ROYALE,139.6,0.5828,0.4781,0.7253
+A-23446,B-34346,Icon Regency,Bhagini Residency - A Boutique Hotel,7.4,0.581,0.198,0.8776
+A-53789,B-87361," S M Stay INN, Kormanagala",Regenta Inn Grand Koramangala,144.4,0.5795,0.3411,0.8643
+A-64636,B-40058,Sai Service Apartment,OYO 43308 Sri Sai Guru Comforts,21.0,0.5772,0.168,0.9392
+A-41914,B-32619,Hotel Royal Residence HSR Layout Bangalore,OYO 12033 HOTEL ROYAL RESIDENCE,5.5,0.5734,0.6439,0.5537
+A-82365,B-49737,Hotel Mint Green Path,The Green Path,67.7,0.5718,0.5832,0.625
+A-39672,B-21617,La Serene Boutique Hotel - Manyata Tech Park,The Auberge - Boutique Hotel,117.4,0.5696,0.4539,0.6914
+A-37948,B-94332,Hotel O Sri Sai Guru Comforts,Sai Service Apatment,21.5,0.5688,0.1952,0.8995
+A-61712,B-13234,OYO 25036 Suraksha Residency,Gavishree Residency,46.3,0.5685,0.4215,0.7184
+A-93082,B-97063,Amulya Royal Inn,Hotel Amulya Royal Inn,1.1,0.568,0.8528,0.3485
+A-54967,B-45956,The Green Path Eco Hotel,GREEN PATH ECO,29.0,0.568,0.7638,0.4588
+A-17310,B-77940,Classic With Twin Bedindiranagar,Hotel O Suryanaarayana Swamy Temple Indiranagar,3.0,0.5652,0.3094,0.745
+A-70612,B-75489,Hotel Sandalwood inn,HOTEL VINTTAGE PARK,38.9,0.5641,0.2565,0.8236
+A-23002,B-32983,OYO 25039 Wisteria Hbr Layout,Hotel Wisteria,185.8,0.5639,0.4276,0.781
+A-92893,B-51273,FabHotel Move Inn,OYO 7888 Hotel Move Inn,23.4,0.5616,0.6489,0.5316
+A-06682,B-30524,Super Collection O Indiranagar,"BYOC Hostels, Indiranagar",132.9,0.56,0.677,0.5548
+A-82321,B-44991,HHI Select,"The HHI Select, Bengaluru",303.8,0.56,0.6455,0.6289
+A-18575,B-74452,Midtown Suites  Marathahalli,Samhitha Suites,390.6,0.5585,0.3478,0.9221
+A-77453,B-24104,Super OYO Townhouse OAK Spruce Hotels A2 Indiranagar,Hotel The Haven - Indiranagar,80.2,0.5577,0.427,0.7207
+A-04131,B-52689,Hotel RJ Inn,HOTEL VBR GRAND INN,215.2,0.557,0.5298,0.6992
+A-55271,B-27855,FabHotel Royale Basant Residency,COMFORT INN VIJAY RESIDENCY,176.7,0.5563,0.3612,0.8117
+A-31950,B-03724,FabHotel Sairam Residency - Nr. Gandhi Nagar,SAIRAM RESIDENCY,11.6,0.5524,0.7071,0.4605
+A-08515,B-00288,Air Avenue Hotel - Airport,Tranzotel Bangalore Airport Hotel,309.3,0.5497,0.5144,0.7368
+A-98362,B-16170,FabHotel I Residency,i residency copital o,96.2,0.5496,0.7237,0.479
+A-17852,B-86144,Treebo White Inn Koramangala,Mystic Hotel Koramangala,195.8,0.5467,0.49,0.6985
+A-18795,B-17494,Livi Suites ,Ya Inn & Suites,319.8,0.5459,0.5017,0.7071
+A-55026,B-88566,FabHotel Crown Suites,HOTEL O MAPLE IN SUITES,101.7,0.5445,0.5217,0.6271
+A-16623,B-59995,Jovens Central Hotel,Oriva Joven's Central - Brigade Road,15.3,0.5443,0.4602,0.6361
+A-06682,B-97443,Super Collection O Indiranagar,Collection O Bangalore Halasuru Metro Station,0.4,0.544,0.0,0.9471
+A-95845,B-09301,"Grand Continent Kormangala, Bangalore",Staywithus Villa Koramangala,140.0,0.5439,0.3381,0.7857
+A-84450,B-46996,Hotel Le Grandeur,Hotel New Atithya,89.3,0.5438,0.2941,0.7972
+A-87969,B-14021,FabHotel Shreyas Inn - Kaikondrahalli Lake,Fabhotel Shreyas Inn,22.4,0.5422,0.5957,0.5294
+A-36575,B-00360, Hostelife Mahadevapura Bangalore,MS Comforts,190.4,0.5419,0.0,0.9759
+A-64927,B-83721,Midtown Suites,Lords MidTown Suites Bangalore,72.3,0.5415,0.6614,0.4807
+A-82785,B-08477,Vera by Bisque,VERA HOSPITALITY SERVICE,15.7,0.5405,0.4082,0.6683
+A-51506,B-51579,Hotel Well Suites - Electronic City,"Hotel Well Suites, Bangalore",11.4,0.5392,0.5695,0.5381
+A-46541,B-32791,Bloom Hotel - HSR Layout Sec 6 Bangalore,"The Hosteller Bangalore, HSR Layout",441.9,0.5388,0.5678,0.6947
+A-49582,B-80892,Hotel Nandhini (Whitefield),Bengaluru Whitefield,30.3,0.5379,0.4472,0.566
+A-68488,B-36809,Super Collection O HSR Layout,Townhouse Oak Bangalore Felicity Mall,0.0,0.5377,0.0,0.9528
+A-55271,B-13234,FabHotel Royale Basant Residency,Gavishree Residency,181.3,0.5359,0.4305,0.686
+A-65179,B-73882,UPAR Hotels Brookfield,Suraksha Stay Brookfield,263.0,0.5349,0.4352,0.7205
+A-11302,B-99852,Hotel Rism Suites Koramangala Hotel You manage thi,Fabhotel Raayara Suites,10.0,0.5343,0.2037,0.8112
+A-76104,B-25013,VOVO HOTELS - Bangalore International Airport,Orange Corner Bangalore international airport,92.2,0.5333,0.7118,0.4503
+A-90037,B-61179,St.Marks Hotel,Hotel Edge,347.4,0.5322,0.4226,0.7862
+A-61546,B-50606,"Vivanta Bengaluru, Residency Road","ITC Gardenia, a Luxury Collection Hotel, Bengaluru",124.4,0.5288,0.2552,0.7826
+A-94577,B-61126,Empire International Church Street,FabHotel 29th Church Inn,186.4,0.5287,0.31,0.7945
+A-76114,B-50834,FabHotel Sanctuary Suites,Wandr Virgo,15.9,0.5254,0.0,0.9523
+A-06682,B-55932,Super Collection O Indiranagar,Shilton Residence - Indiranagar,157.3,0.5252,0.6159,0.5358
+A-74509,B-16557,"Regenta Inn Grand, ORR - Mahadevpura",Olive Hotel Mahadevapura by Embassy Group,159.4,0.5251,0.3198,0.7668
+A-59269,B-13506,VP International,Hotel Monarch International Jayanagar,63.2,0.5241,0.5604,0.5346
+A-32913,B-10394,Manjusri Paradise,Sri Balaji Paradise,33.3,0.524,0.6121,0.449
+A-58431,B-21751,The Citadel Hotel,The Rialto Hotel,143.4,0.5227,0.5162,0.5913
+A-01611,B-57512,Olivia Inn & Suites,Treebo Sahara Suites,309.5,0.5222,0.4036,0.7298
+A-61546,B-37196,"Vivanta Bengaluru, Residency Road",Hotel Ballal Residency,93.6,0.5215,0.3392,0.7144
+A-34754,B-30524,FabHotel Prime Indira Nagar,"BYOC Hostels, Indiranagar",49.0,0.5213,0.5303,0.527
+A-36431,B-69999,Tranzotel Bangalore Airport,40 Winks Airport Transit Stay,89.6,0.5211,0.3574,0.6978
+A-24395,B-54220,Hotel Gavishree Residency,Hotel GM Plaza,219.5,0.5208,0.3207,0.7833
+A-21392,B-29271,Ya inn,FabHotel Avenue Inn,196.9,0.5208,0.3873,0.7214
+A-09115,B-66592,Hotel Royal Comfort Jayanagar,Hotel VP International,125.3,0.5202,0.2375,0.8047
+A-61546,B-72396,"Vivanta Bengaluru, Residency Road",Octave Suites Residency Rd,91.6,0.5201,0.3467,0.7047
+A-73893,B-59412,Hotel Elmas,Elmas Suites - Bellandur,7.0,0.5191,0.3214,0.6844
+A-34754,B-24104,FabHotel Prime Indira Nagar,Hotel The Haven - Indiranagar,156.6,0.5187,0.5,0.6112
+A-34143,B-71581,Hotel Amshi International,Hotel Likhith International,268.6,0.5186,0.6928,0.5107
+A-29117,B-20547,Apex Inn - Manyata,Capital O 61292 Manyata Sterling,15.0,0.5178,0.3731,0.6078
+A-37948,B-25106,Hotel O Sri Sai Guru Comforts,A V Comforts,477.5,0.5175,0.504,0.7481
+A-75047,B-90955,FabHotel GRK Comforts,Pratik Comforts,277.9,0.5174,0.6708,0.5294
+A-11329,B-46906,Orchid Suites,TrustedStay Plot 12&12 1,17.5,0.5169,0.0,0.9342
+A-54967,B-55907,The Green Path Eco Hotel,The Urban Nest Hotel,212.3,0.5157,0.3651,0.7115
+A-11810,B-42407,SRS Suites,4 Seasons Suites,251.1,0.5149,0.5534,0.5654
+A-80720,B-73064,Seasons Suites-Koramangala,Orange Tree Residency Koramangala,308.1,0.5123,0.4191,0.727
+A-17818,B-07506,Vista Suites,Treebo Trend Rove Inn & Suites,43.8,0.5114,0.4472,0.5859
+A-17818,B-11008,Vista Suites,"Hotel Vista Suites, Bangalore",3.6,0.5112,0.6547,0.3769
+A-54029,B-52689,HLV Grand Inn,HOTEL VBR GRAND INN,175.8,0.5097,0.5727,0.5171
+A-24395,B-06603,Hotel Gavishree Residency,Golden Residency,100.0,0.5093,0.4714,0.5873
+A-04131,B-30696,Hotel RJ Inn,Hotel BCP Suites,94.4,0.5093,0.3608,0.6708
+A-05352,B-64721,Hotel Sky Loft Bangalore Airport,VOVO HOTELS,61.1,0.5092,0.2132,0.7502
+A-96081,B-24104,Super Townhouse Oak A2 Indiranagar 2nd Stage,Hotel The Haven - Indiranagar,80.3,0.5077,0.3191,0.6935
+A-55271,B-30895,FabHotel Royale Basant Residency,Ci Vijay Residency,176.7,0.507,0.4423,0.6389
+A-85503,B-22255,Townhouse Indiranagar Formerly Leela Park Domlur,Super Townhouse Indiranagar Formerly Leela Park Domlur,12.7,0.5069,0.6383,0.3807
+A-39239,B-03216,Capital O Regal suites,Collection O 30088 Jayanagar,96.9,0.5062,0.0,0.9458
+A-39418,B-89246,Hotel Sai Comforts,Hotel Sing 65,115.4,0.5062,0.3922,0.6113
+A-97592,B-89334,BCP Suites,Hotel Sigma Suites,48.6,0.5059,0.4472,0.5474
+A-17852,B-52085,Treebo White Inn Koramangala,Olive Zip Koramangala 4th Block by Embassy Group,287.8,0.5058,0.4311,0.6944
+A-63881,B-46246,Hotel RK Koramangala,Nest Hotel Koramangala by Agira Hotels,110.1,0.5057,0.7628,0.3571
+A-63881,B-72860,Hotel RK Koramangala,Fabexpress Grand View,7.5,0.5055,0.0,0.9044
+A-54926,B-24104,"GoSTOPS Bengaluru, Indiranagar -  - Private Rooms & Dorms",Hotel The Haven - Indiranagar,83.1,0.5049,0.2964,0.7062
+A-03256,B-18064,Church's Inn Near Cubbon Park,TREEBO TREND 29 CHURCH INN,32.3,0.5041,0.7206,0.3519
+A-51141,B-13985,Collection O N R Residency Near Deepanjali Nagar Metro Station,Collection O Madhura Residency,10.1,0.5041,0.6054,0.397
+A-19358,B-83984,Lilac Hotel 3rd Block,Hotel Pai Viceroy,158.7,0.5034,0.2646,0.7418
+A-26648,B-17494,Collection O Ya Inn And Suites,Ya Inn & Suites,158.0,0.5029,0.8072,0.32
+A-44417,B-64541,Collection O 29 Church's Inn Near Cubbon Park,Hotel Empire International - Church Street,166.0,0.5021,0.3266,0.6944
+A-51723,B-23724,Felix Inn  Manyata Tech Park,Felix Inn Boutique Hotel - Manyata Tech Park,121.5,0.5006,0.7721,0.3252

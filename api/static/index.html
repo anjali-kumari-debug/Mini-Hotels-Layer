@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Canonical Hotels — Bangalore</title>
+<style>
+  :root {
+    --bg:#f6f7f9; --card:#fff; --ink:#111827; --muted:#6b7280;
+    --line:#e5e7eb; --brand:#1d4ed8; --brand-dark:#14233b;
+    --green-bg:#dcfce7; --green:#166534; --amber-bg:#fef3c7; --amber:#92400e;
+    --blue-bg:#dbeafe; --blue:#1e40af;
+  }
+  * { box-sizing:border-box; }
+  html,body { margin:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+         background:var(--bg); color:var(--ink); }
+  header { background:var(--brand-dark); color:#fff; padding:18px 28px; }
+  header h1 { margin:0; font-size:19px; font-weight:650; }
+  header p { margin:5px 0 0; font-size:12.5px; opacity:.72; }
+  .container { max-width:1180px; margin:0 auto; padding:22px 20px 60px; }
+
+  .toolbar { display:flex; gap:12px; align-items:center; margin-bottom:6px; }
+  .search { position:relative; flex:1; }
+  .search input { width:100%; padding:13px 16px 13px 42px; border:1px solid var(--line);
+                  border-radius:12px; font-size:15px; background:#fff; outline:none; }
+  .search input:focus { border-color:var(--brand); box-shadow:0 0 0 3px rgba(29,78,216,.12); }
+  .search svg { position:absolute; left:14px; top:13px; width:18px; height:18px; fill:none;
+                stroke:var(--muted); stroke-width:2; }
+  .meta { color:var(--muted); font-size:13px; margin:12px 2px; }
+
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:14px; }
+  .hcard { background:var(--card); border:1px solid var(--line); border-radius:14px;
+           overflow:hidden; cursor:pointer; transition:.12s; display:flex; flex-direction:column; }
+  .hcard:hover { box-shadow:0 6px 20px rgba(0,0,0,.10); transform:translateY(-2px);
+                 border-color:#cbd5e1; }
+  .thumb { height:150px; background:#eef1f5 center/cover no-repeat; position:relative; }
+  .thumb .noimg { position:absolute; inset:0; display:flex; align-items:center;
+                  justify-content:center; color:#aab2bd; font-size:12px; }
+  .hcard .body { padding:12px 14px 14px; flex:1; display:flex; flex-direction:column; }
+  .hcard .name { font-weight:640; font-size:14.5px; line-height:1.25;
+                 display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical;
+                 overflow:hidden; }
+  .hcard .addr { font-size:12px; color:var(--muted); margin-top:5px; line-height:1.35;
+                 display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical;
+                 overflow:hidden; flex:1; }
+  .row { display:flex; gap:6px; margin-top:10px; flex-wrap:wrap; align-items:center; }
+  .tag { font-size:10.5px; padding:3px 9px; border-radius:20px; font-weight:600; letter-spacing:.02em; }
+  .tag.merged { background:var(--green-bg); color:var(--green); }
+  .tag.single { background:var(--amber-bg); color:var(--amber); }
+  .tag.conf { background:var(--blue-bg); color:var(--blue); }
+  .tag.stars { background:#fff7ed; color:#c2410c; }
+
+  .pager { display:flex; justify-content:center; align-items:center; gap:8px; margin-top:26px; }
+  .pager button { padding:9px 16px; border:1px solid var(--line); background:#fff; border-radius:9px;
+                  font-size:13px; cursor:pointer; color:var(--ink); }
+  .pager button:hover:not(:disabled) { border-color:var(--brand); color:var(--brand); }
+  .pager button:disabled { opacity:.4; cursor:not-allowed; }
+  .pager .info { font-size:13px; color:var(--muted); min-width:130px; text-align:center; }
+
+  /* modal */
+  .overlay { position:fixed; inset:0; background:rgba(17,24,39,.55); display:none;
+             align-items:flex-start; justify-content:center; padding:34px 16px; overflow:auto; z-index:50; }
+  .overlay.open { display:flex; }
+  .modal { background:#fff; width:100%; max-width:860px; border-radius:16px; overflow:hidden;
+           box-shadow:0 20px 60px rgba(0,0,0,.3); }
+  .modal-hd { padding:20px 24px; border-bottom:1px solid var(--line); position:relative; }
+  .modal-hd h2 { margin:0; font-size:20px; }
+  .modal-hd .sub { color:var(--muted); font-size:13px; margin-top:4px; }
+  .close { position:absolute; right:16px; top:16px; width:32px; height:32px; border-radius:8px;
+           border:none; background:#f1f3f5; font-size:18px; cursor:pointer; color:#444; }
+  .close:hover { background:#e5e7eb; }
+  .modal-bd { padding:20px 24px 28px; }
+  .gallery { display:flex; gap:8px; overflow-x:auto; padding-bottom:6px; margin-bottom:6px; }
+  .gallery img { height:150px; border-radius:10px; object-fit:cover; flex:0 0 auto; }
+  .sec { margin-top:22px; }
+  .sec h3 { font-size:11.5px; text-transform:uppercase; letter-spacing:.06em; color:#9ca3af;
+            margin:0 0 10px; border-bottom:1px solid var(--line); padding-bottom:6px; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; }
+  .chip { font-size:12px; background:#f1f3f5; border-radius:7px; padding:4px 9px; color:#374151; }
+  .why { font-size:13px; color:#4b5563; background:#f9fafb; border:1px solid var(--line);
+         border-radius:10px; padding:12px 14px; line-height:1.5; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .srcbox { background:#f9fafb; border:1px solid var(--line); border-radius:10px; padding:12px 14px;
+            font-size:12.5px; line-height:1.5; }
+  .srcbox .lbl { font-weight:700; font-size:11px; color:var(--brand); text-transform:uppercase;
+                 letter-spacing:.04em; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th,td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:#9ca3af; font-weight:600; font-size:10.5px; text-transform:uppercase; letter-spacing:.04em; }
+  .pill { font-size:10px; padding:2px 8px; border-radius:20px; font-weight:600; white-space:nowrap; }
+  .pill.matched { background:var(--green-bg); color:var(--green); }
+  .pill.only_a { background:#e0e7ff; color:#3730a3; }
+  .pill.only_b { background:#fce7f3; color:#9d174d; }
+  .pill.pending { background:var(--amber-bg); color:var(--amber); }
+  .pill.different { background:#fee2e2; color:#991b1b; }
+  .attr { color:#6b7280; font-size:11px; margin-top:3px; }
+  .empty { color:#9ca3af; text-align:center; padding:50px; }
+  .loading { color:#9ca3af; text-align:center; padding:50px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Canonical Hotels — Bangalore</h1>
+  <p>Merged supplier A + B layer · click a hotel for provenance, matched rooms & near-misses</p>
+</header>
+
+<div class="container">
+  <div class="toolbar">
+    <div class="search">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+      <input id="q" placeholder="Search hotels by name or address…" autocomplete="off" />
+    </div>
+  </div>
+  <div id="meta" class="meta"></div>
+  <div id="grid" class="grid"></div>
+  <div id="pager" class="pager"></div>
+</div>
+
+<div id="overlay" class="overlay" onclick="if(event.target===this)closeModal()">
+  <div class="modal">
+    <div class="modal-hd">
+      <button class="close" onclick="closeModal()">×</button>
+      <h2 id="m-name"></h2>
+      <div class="sub" id="m-sub"></div>
+    </div>
+    <div class="modal-bd" id="m-body"></div>
+  </div>
+</div>
+
+<script>
+const PAGE = 24;
+let offset = 0, total = 0, query = "";
+
+const esc = s => (s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const gridEl = document.getElementById('grid');
+const metaEl = document.getElementById('meta');
+const pagerEl = document.getElementById('pager');
+const qEl = document.getElementById('q');
+
+async function load(){
+  gridEl.innerHTML = '<div class="loading">Loading…</div>';
+  const url = `/hotels?search=${encodeURIComponent(query)}&limit=${PAGE}&offset=${offset}`;
+  const d = await (await fetch(url)).json();
+  total = d.total_matches;
+  renderGrid(d.hotels);
+  renderMeta(d);
+  renderPager();
+}
+
+function renderMeta(d){
+  const from = total ? d.offset+1 : 0;
+  const to = d.offset + d.count;
+  metaEl.textContent = `${total.toLocaleString()} hotels${query?` matching “${query}”`:''} · showing ${from}–${to}`;
+}
+
+function renderGrid(hotels){
+  if(!hotels.length){ gridEl.innerHTML='<div class="empty">No hotels match your search.</div>'; return; }
+  gridEl.innerHTML = hotels.map(h=>{
+    const thumb = h.thumbnail
+      ? `<div class="thumb" style="background-image:url('${esc(h.thumbnail)}')"></div>`
+      : `<div class="thumb"><div class="noimg">no image</div></div>`;
+    return `<div class="hcard" onclick="openHotel('${esc(h.id)}')">
+      ${thumb}
+      <div class="body">
+        <div class="name">${esc(h.name)||'(unnamed)'}</div>
+        <div class="addr">${esc(h.address)||'—'}</div>
+        <div class="row">
+          <span class="tag ${h.source_count===2?'merged':'single'}">${h.source_count===2?'A + B':'single'}</span>
+          <span class="tag conf">${Math.round(h.confidence*100)}%</span>
+          ${h.stars?`<span class="tag stars">${esc(h.stars)}★</span>`:''}
+        </div>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function renderPager(){
+  const pages = Math.max(1, Math.ceil(total/PAGE));
+  const cur = Math.floor(offset/PAGE)+1;
+  pagerEl.innerHTML = `
+    <button ${offset<=0?'disabled':''} onclick="go(0)">« First</button>
+    <button ${offset<=0?'disabled':''} onclick="go(${offset-PAGE})">‹ Prev</button>
+    <span class="info">Page ${cur} of ${pages}</span>
+    <button ${offset+PAGE>=total?'disabled':''} onclick="go(${offset+PAGE})">Next ›</button>
+    <button ${offset+PAGE>=total?'disabled':''} onclick="go(${(pages-1)*PAGE})">Last »</button>`;
+}
+
+function go(o){ offset = Math.max(0,o); window.scrollTo(0,0); load(); }
+
+// ---- detail modal ----
+function attrLine(a){
+  const parts=[];
+  for(const k of ['room_class','bed_type','view','meal_plan','occupancy','ac','smoking'])
+    if(a[k]) parts.push(`${k.replace('_',' ')}: ${a[k]}`);
+  return parts.length?`<div class="attr">${esc(parts.join(' · '))}</div>`:'';
+}
+
+async function openHotel(id){
+  const ov=document.getElementById('overlay');
+  ov.classList.add('open');
+  document.getElementById('m-body').innerHTML='<div class="loading">Loading…</div>';
+  document.getElementById('m-name').textContent='';
+  document.getElementById('m-sub').textContent='';
+  const h = await (await fetch('/hotels/'+encodeURIComponent(id))).json();
+  renderDetail(h);
+}
+function closeModal(){ document.getElementById('overlay').classList.remove('open'); }
+document.addEventListener('keydown',e=>{ if(e.key==='Escape')closeModal(); });
+
+function renderDetail(h){
+  document.getElementById('m-name').textContent = h.name || '(unnamed)';
+  const loc = h.lat ? ` · ${h.lat.toFixed(4)}, ${h.lon.toFixed(4)}` : '';
+  document.getElementById('m-sub').textContent = (h.address||'')+loc;
+
+  const m=h.match||{};
+  const imgs=(h.images||[]).slice(0,10)
+    .map(u=>`<img src="${esc(u)}" loading="lazy" onerror="this.remove()"/>`).join('');
+  const amen=(h.amenities||[]).map(a=>`<span class="chip">${esc(a)}</span>`).join('') || '<span class="chip">none listed</span>';
+
+  const why = `method <b>${esc(m.method||'')}</b>`
+    + (m.name_cosine?` · name cos ${m.name_cosine}`:'')
+    + (m.address_cosine?` · address cos ${m.address_cosine}`:'')
+    + (m.distance_m?` · ${m.distance_m} m apart`:'')
+    + (m.ai_reason?`<br>AI reasoning: <i>${esc(m.ai_reason)}</i>`:'');
+
+  const src = s => s
+    ? `<div class="lbl">${s.id.startsWith('A')?'Supplier A':'Supplier B'} · ${esc(s.id)}</div>
+       ${esc(s.name)}<br><span style="color:#6b7280">${esc(s.address)}</span>`
+    : `<span style="color:#9ca3af">not present on this side</span>`;
+
+  const rooms=(h.rooms||[]).map(r=>`
+    <tr><td><span class="pill ${r.status}">${r.status}</span></td>
+      <td>${esc(r.name)}${attrLine(r.attributes||{})}</td>
+      <td>${r.source_room_a?esc(r.source_room_a.name):'—'}</td>
+      <td>${r.source_room_b?esc(r.source_room_b.name):'—'}</td>
+      <td>${r.status==='matched'?Math.round(r.confidence*100)+'%':'—'}</td></tr>`).join('')
+    || '<tr><td colspan="5" style="color:#9ca3af">no rooms listed</td></tr>';
+
+  const nm=(h.near_misses||[]).map(n=>`
+    <tr><td><span class="pill ${n.verdict}">${n.verdict}</span></td>
+      <td>${esc(n.other_name)} <span style="color:#9ca3af">(${esc(n.other_source_id)})</span></td>
+      <td>${n.combined_score}</td><td>${n.distance_m} m</td>
+      <td style="color:#6b7280">${esc(n.reason||'')}</td></tr>`).join('')
+    || '<tr><td colspan="5" style="color:#9ca3af">none — no ambiguous candidates</td></tr>';
+
+  document.getElementById('m-body').innerHTML=`
+    <div class="row" style="margin:0 0 14px">
+      <span class="tag conf">confidence ${Math.round(h.confidence*100)}%</span>
+      <span class="tag ${h.sources.supplier_a&&h.sources.supplier_b?'merged':'single'}">${esc((m.stage||'').replace(/_/g,' '))}</span>
+      ${h.stars?`<span class="tag stars">${esc(h.stars)}★</span>`:''}
+    </div>
+    ${imgs?`<div class="gallery">${imgs}</div>`:''}
+    <div class="sec"><h3>Why this is one hotel</h3><div class="why">${why}</div></div>
+    <div class="sec"><h3>Source records (provenance)</h3>
+      <div class="two"><div class="srcbox">${src(h.sources.supplier_a)}</div>
+        <div class="srcbox">${src(h.sources.supplier_b)}</div></div></div>
+    <div class="sec"><h3>Amenities (${(h.amenities||[]).length})</h3><div class="chips">${amen}</div></div>
+    <div class="sec"><h3>Rooms (${(h.rooms||[]).length})</h3>
+      <table><thead><tr><th>status</th><th>canonical room</th><th>supplier A</th><th>supplier B</th><th>conf</th></tr></thead>
+      <tbody>${rooms}</tbody></table></div>
+    <div class="sec"><h3>Near-miss candidates (${(h.near_misses||[]).length})</h3>
+      <table><thead><tr><th>verdict</th><th>other hotel</th><th>score</th><th>distance</th><th>reason</th></tr></thead>
+      <tbody>${nm}</tbody></table></div>`;
+}
+
+qEl.addEventListener('input',()=>{ clearTimeout(window._t);
+  window._t=setTimeout(()=>{ query=qEl.value.trim(); offset=0; load(); },220); });
+load();
+</script>
+</body>
+</html>
